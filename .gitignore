@@ -1,0 +1,184 @@
+# =====================================================================
+# REDIGE — .gitignore
+# Back-end: Python + FastAPI (src/backend) | Front-end: React + TS (src/frontend)
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+# 1. SEGREDOS E CONFIGURAÇÃO LOCAL  (nunca versionar)
+# ---------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+secrets.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+service-account*.json
+.secrets*
+*.local
+
+
+# ---------------------------------------------------------------------
+# 2. DOCUMENTOS REAIS DA UFPB  (minutas, uploads e resultados)
+#    Minutas podem conter dados internos e nomes de pessoas.
+#    Os testes geram DOCX em memória; não dependem destas pastas.
+# ---------------------------------------------------------------------
+uploads/
+upload/
+minutas/
+minutas_reais/
+entrada/
+saida/
+output/
+outputs/
+revisadas/
+*_revisada.docx
+*_revisada.doc
+**/storage/
+**/tmp_uploads/
+data/private/
+dados_sigilosos/
+
+# Arquivos temporários do Word/LibreOffice (conversão .doc → .docx)
+~$*
+.~lock.*#
+*.tmp
+*.bak
+*.swp
+redige_convert_*/
+redige_pdf_*/
+
+# Documentos internos/rascunhos (descomente o que não deve ir ao GitHub)
+# docs/internos/
+# *.pdf
+
+
+# ---------------------------------------------------------------------
+# 3. BANCO DE DADOS E ARQUIVOS DE DADOS LOCAIS
+# ---------------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sql.gz
+dump*.sql
+*.dump
+
+
+# ---------------------------------------------------------------------
+# 4. LOGS E RELATÓRIOS GERADOS
+# ---------------------------------------------------------------------
+*.log
+logs/
+log/
+relatorios/
+audit/
+auditoria/
+
+
+# ---------------------------------------------------------------------
+# 5. PYTHON (back-end)
+# ---------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais (o seu fica em src/.venv)
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+
+# Pacotes e builds
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+.python-version
+
+# Testes, cobertura e ferramentas de qualidade
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.pytype/
+
+# Notebooks
+.ipynb_checkpoints/
+
+
+# ---------------------------------------------------------------------
+# 6. FRONT-END (React + TypeScript)
+# ---------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+.npm/
+.next/
+.vite/
+.parcel-cache/
+.turbo/
+.eslintcache
+*.tsbuildinfo
+**/dist/
+**/build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ---------------------------------------------------------------------
+# 7. ARQUIVOS COMPACTADOS E ENTREGAS (ex.: src.zip na raiz)
+# ---------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+
+# ---------------------------------------------------------------------
+# 8. EDITORES, IDEs E SISTEMA OPERACIONAL
+# ---------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+*.sublime-*
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.directory
+
+
+# ---------------------------------------------------------------------
+# 9. DOCKER / DEPLOY LOCAL
+# ---------------------------------------------------------------------
+docker-compose.override.yml
+.docker/
+*.pid

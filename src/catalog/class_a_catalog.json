@@ -1,0 +1,62 @@
+{
+  "versao": "provisoria-integracao",
+  "status": "Catálogo provisório gerado para teste de integração; substituir pelo catálogo normativo aprovado antes de uso institucional.",
+  "regras": [
+    {
+      "id": "A1",
+      "nome": "Numeração de artigos e parágrafos",
+      "descricao": "Padronização do sufixo ordinal/cardinal conforme regra implementada.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A2",
+      "nome": "Parágrafo único",
+      "descricao": "Identificação do parágrafo único quando houver um único parágrafo numerado como 1.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A3",
+      "nome": "RESOLVE autônomo",
+      "descricao": "Regra não implementada nesta versão.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A4",
+      "nome": "Pontuação de enumerações",
+      "descricao": "Padronização da pontuação em enumerações conforme regra implementada.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A5",
+      "nome": "Padronização de datas",
+      "descricao": "Padronização de datas conforme regra implementada.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A6",
+      "nome": "Siglas institucionais",
+      "descricao": "Padronização de siglas institucionais conforme regra implementada.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": true
+    },
+    {
+      "id": "A7",
+      "nome": "Incisos e alíneas",
+      "descricao": "Regra não implementada nesta versão.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": false
+    },
+    {
+      "id": "A8",
+      "nome": "Formatação física",
+      "descricao": "Regra não implementada nesta versão.",
+      "fonte": "A confirmar no catálogo normativo aprovado.",
+      "implementada": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "PT Sans", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--mf-primary, #7c3aed);
+  outline-offset: 2px;
+}
+
+.mf-font-head {
+  font-family: "PT Serif", Georgia, serif;
+}
+
+.mf-font-mono {
+  font-family: "PT Mono", monospace;
+}
+
+.mf-font-ui {
+  font-family: "PT Sans", Arial, sans-serif;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1.2em;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  vertical-align: middle;
+}
