@@ -1,12 +1,5 @@
-# =====================================================================
-# REDIGE — .gitignore
-# Back-end: Python + FastAPI (src/backend) | Front-end: React + TS (src/frontend)
-# =====================================================================
 
 
-# ---------------------------------------------------------------------
-# 1. SEGREDOS E CONFIGURAÇÃO LOCAL  (nunca versionar)
-# ---------------------------------------------------------------------
 .env
 .env.*
 !.env.example
@@ -25,11 +18,6 @@ service-account*.json
 *.local
 
 
-# ---------------------------------------------------------------------
-# 2. DOCUMENTOS REAIS DA UFPB  (minutas, uploads e resultados)
-#    Minutas podem conter dados internos e nomes de pessoas.
-#    Os testes geram DOCX em memória; não dependem destas pastas.
-# ---------------------------------------------------------------------
 uploads/
 upload/
 minutas/
@@ -46,7 +34,6 @@ revisadas/
 data/private/
 dados_sigilosos/
 
-# Arquivos temporários do Word/LibreOffice (conversão .doc → .docx)
 ~$*
 .~lock.*#
 *.tmp
@@ -55,14 +42,9 @@ dados_sigilosos/
 redige_convert_*/
 redige_pdf_*/
 
-# Documentos internos/rascunhos (descomente o que não deve ir ao GitHub)
-# docs/internos/
-# *.pdf
 
 
-# ---------------------------------------------------------------------
-# 3. BANCO DE DADOS E ARQUIVOS DE DADOS LOCAIS
-# ---------------------------------------------------------------------
+
 *.sqlite
 *.sqlite3
 *.db
@@ -72,9 +54,7 @@ dump*.sql
 *.dump
 
 
-# ---------------------------------------------------------------------
-# 4. LOGS E RELATÓRIOS GERADOS
-# ---------------------------------------------------------------------
+
 *.log
 logs/
 log/
@@ -83,15 +63,13 @@ audit/
 auditoria/
 
 
-# ---------------------------------------------------------------------
-# 5. PYTHON (back-end)
-# ---------------------------------------------------------------------
+
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 
-# Ambientes virtuais (o seu fica em src/.venv)
+
 .venv/
 venv/
 env/
@@ -99,7 +77,7 @@ ENV/
 **/.venv/
 **/venv/
 
-# Pacotes e builds
+
 build/
 dist/
 *.egg-info/
@@ -108,7 +86,7 @@ wheels/
 pip-wheel-metadata/
 .python-version
 
-# Testes, cobertura e ferramentas de qualidade
+
 .pytest_cache/
 .coverage
 .coverage.*
@@ -122,13 +100,10 @@ htmlcov/
 .pyright/
 .pytype/
 
-# Notebooks
+
 .ipynb_checkpoints/
 
 
-# ---------------------------------------------------------------------
-# 6. FRONT-END (React + TypeScript)
-# ---------------------------------------------------------------------
 node_modules/
 .pnp
 .pnp.js
@@ -149,9 +124,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 
-# ---------------------------------------------------------------------
-# 7. ARQUIVOS COMPACTADOS E ENTREGAS (ex.: src.zip na raiz)
-# ---------------------------------------------------------------------
 *.zip
 *.tar
 *.tar.gz
@@ -160,9 +132,6 @@ pnpm-debug.log*
 *.rar
 
 
-# ---------------------------------------------------------------------
-# 8. EDITORES, IDEs E SISTEMA OPERACIONAL
-# ---------------------------------------------------------------------
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
@@ -176,9 +145,7 @@ desktop.ini
 .directory
 
 
-# ---------------------------------------------------------------------
-# 9. DOCKER / DEPLOY LOCAL
-# ---------------------------------------------------------------------
+
 docker-compose.override.yml
 .docker/
 *.pid
